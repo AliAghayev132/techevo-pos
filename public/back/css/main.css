@@ -1,0 +1,39 @@
+.app-footer {
+    font-size: .75rem;
+    padding: 10px 25px 10px 25px;
+    display: flex;
+    justify-content: flex-end;
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+}
+
+.btn-toolbar{
+    align-items: center;
+}
+
+a.btn{
+    height: 37px;
+}
+
+nav.sidebar-wrapper{
+    overflow-y: auto;
+}
+
+nav::-webkit-scrollbar {
+    width: 12px;
+}
+
+nav::-webkit-scrollbar-track {
+    background: #c4c4c4;
+}
+
+nav::-webkit-scrollbar-thumb {
+    background: #065036;
+    border: 3px solid #c4c4c4;
+}
+
+nav::-webkit-scrollbar-thumb:hover {
+    background: #087f5b;
+}

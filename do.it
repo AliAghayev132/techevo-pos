@@ -1,0 +1,7 @@
+1) xaricden_alis tableda maya_deyeri => birinin_qiymeti deyis
+2) kassa_emeliyyatlaris tableda Fakturadan tam iadə (id=8) və Xarici alışlarda tam iadə (id=9) əməliyyatların əlavə et
+
+
+3) sales cədvəlin aşağıdakı kimi dəyiş
+    $table->unsignedBigInteger('stock_id')->nullable();
+    $table->unsignedBigInteger('bundle_id')->nullable();
